@@ -7,12 +7,11 @@
 
   - 组合问题
   - 排列问题
-  - 其他回溯算法问题
+  - [其他回溯算法问题](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95---%E5%85%B6%E4%BB%96%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95%E9%97%AE%E9%A2%98)
 - 贪心算法
 - 排序算法
-- 分而治之算法
+- [分而治之算法](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%88%86%E8%80%8C%E6%B2%BB%E4%B9%8B%E7%AE%97%E6%B3%95)
 - [排序算法](https://github.com/232295311/Tuland-LeetCode/wiki/%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95)
-- 分而治之
 - 子串匹配
 - 约瑟夫环
 - 原地哈希
@@ -21,7 +20,7 @@
   - n数之和问题
   - 组合总和问题
   - 括号问题
-  - 回文串问题
+  - [回文串问题](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%85%B6%E4%BB%96%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98---%E5%9B%9E%E6%96%87%E4%B8%B2%E9%97%AE%E9%A2%98)
 - BFS
 
   - 二叉树的 BFS
@@ -30,19 +29,19 @@
 - DFS
 
   - [二叉树的 DFS](https://github.com/232295311/Tuland-LeetCode/wiki/DFS---%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84-DFS)
-  - 图的 DFS
+  - [图的 DFS](https://github.com/232295311/Tuland-LeetCode/wiki/DFS---%E5%9B%BE%E7%9A%84-DFS)
   - 其他 BFS
 - 二叉树
 - 动态规划
 
-  - 线性问题 DP
+  - [线性问题 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E7%BA%BF%E6%80%A7%E9%97%AE%E9%A2%98)
   - [背包问题 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
   - 二维动态规划 DP
   - 状态机 DP
 - 数据结构
 
   - 树
-  - 哈希表
+  - [哈希表](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8)
   - [链表](https://github.com/232295311/Tuland-LeetCode/wiki/%E9%93%BE%E8%A1%A8)
   - 栈
   - [单调栈](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8D%95%E8%B0%83%E6%A0%88)
@@ -52,5 +51,5 @@
   - 字典树
 - 区间求和
 
-  - 前缀和
+  - [前缀和](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8C%BA%E9%97%B4%E6%B1%82%E5%92%8C---%E5%89%8D%E7%BC%80%E5%92%8C)
   - 差分
