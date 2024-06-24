@@ -32,15 +32,15 @@
 
   - [二叉树的 DFS](https://github.com/232295311/Tuland-LeetCode/wiki/DFS---%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84-DFS)
   - [图的 DFS](https://github.com/232295311/Tuland-LeetCode/wiki/DFS---%E5%9B%BE%E7%9A%84-DFS)
-  - 其他 BFS
+  - 其他 DFS
 - [二叉树](https://github.com/232295311/Tuland-LeetCode/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
 - 动态规划
 
   - [线性问题 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E7%BA%BF%E6%80%A7%E9%97%AE%E9%A2%98)
   - [背包问题 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
-  - 二维动态规划 DP
+  - [二维动态规划 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E4%BA%8C%E7%BB%B4%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92)
   - [状态机 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E7%8A%B6%E6%80%81%E6%9C%BA-DP)
-  - 树状 DP
+  - [树状 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E6%A0%91%E7%8A%B6-DP-)
 - 数据结构
 
   - 树
