@@ -40,6 +40,7 @@
   - [背包问题 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
   - 二维动态规划 DP
   - [状态机 DP](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92---%E7%8A%B6%E6%80%81%E6%9C%BA-DP)
+  - 树状 DP
 - 数据结构
 
   - 树

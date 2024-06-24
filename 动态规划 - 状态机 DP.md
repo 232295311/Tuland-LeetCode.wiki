@@ -1,7 +1,10 @@
 | 题目                                                         | 难度 | 题解链接                                                     | 备注 |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ | ---- |
 | [714. 买卖股票的最佳时机含手续费](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | 中等 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/solutions/2662996/tuland-dong-tai-gui-hua-_mai-mai-gu-piao-y7uz/) |      |
-|                                                              |      |                                                              |      |
-|                                                              |      |                                                              |      |
-|                                                              |      |                                                              |      |
-|                                                              |      |                                                              |      |
+| [309. 买卖股票的最佳时机含冷冻期](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 中等 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-with-cooldown/solutions/2662974/tuland-dong-tai-gui-hua-_mai-mai-gu-piao-6m21/) |      |
+| [188. 买卖股票的最佳时机 IV](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/) | 困难 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/solutions/2662942/tuland-dong-tai-gui-hua-_mai-mai-gu-piao-ytz1/) |      |
+| [123. 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/) | 困难 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/solutions/2661936/tuland-dong-tai-gui-hua-_mai-mai-gu-piao-1lf1/) |      |
+| [122. 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/) | 中等 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/solutions/2661910/tuland-dong-tai-gui-hua-mai-mai-gu-piao-flpam/) |      |
+| [121. 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/) | 简单 | [LeetCode_题解](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/solutions/2661882/tuland-dong-tai-gui-hua-_mai-mai-gu-piao-ruz5/) |      |
+| [198. 打家劫舍](https://leetcode.cn/problems/house-robber/)  | 中等 | [LeetCode_题解](https://leetcode.cn/problems/house-robber/solutions/2661664/tuland-dong-tai-gui-hua-_da-jia-jie-she-ti99f/) |      |
+| [213. 打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/) | 中等 | [LeetCode_题解](https://leetcode.cn/problems/house-robber-ii/solutions/2661713/tuland-dong-tai-gui-hua-_da-jia-jie-she-1v4to/) |      |
