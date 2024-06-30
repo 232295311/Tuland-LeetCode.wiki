@@ -8,7 +8,7 @@
   - 组合问题
   - 排列问题
   - [其他回溯算法问题](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95---%E5%85%B6%E4%BB%96%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95%E9%97%AE%E9%A2%98)
-- 贪心算法
+- [贪心算法](https://github.com/232295311/Tuland-LeetCode/wiki/%E8%B4%AA%E5%BF%83%E7%AE%97%E6%B3%95-)
 - 排序算法
 - [分而治之算法](https://github.com/232295311/Tuland-LeetCode/wiki/%E5%88%86%E8%80%8C%E6%B2%BB%E4%B9%8B%E7%AE%97%E6%B3%95)
 - [排序算法](https://github.com/232295311/Tuland-LeetCode/wiki/%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95)
